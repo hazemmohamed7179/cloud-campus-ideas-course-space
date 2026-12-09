@@ -4,6 +4,7 @@
 Students often struggle to find lecture slides, lab sheets, and past examples spread across chat groups, personal emails, and unorganized folders. Sometimes outdated files are shared by mistake, wasting study time before exams and labs
 
 # Proposed Idea
+* Use a clear folder naming pattern
 * Create a structured cloud folder space organized by academic year, course code, and week or topic
 * Use clear naming rules for files and dates so the latest version is easy to spot
 * Assign course representatives or teaching assistants to review and organize uploaded materials
