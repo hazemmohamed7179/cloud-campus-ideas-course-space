@@ -13,6 +13,7 @@ Students often struggle to find lecture slides, lab sheets, and past examples sp
 University students, teaching assistants, and course instructors
 
 # Benefits
+* Helps students catch up easily when they miss a class
 * Saves time by keeping all official and approved course materials in one place
 * Reduces confusion over outdated files and scattered chat messages
 * Supports fairer access to study resources across the class
